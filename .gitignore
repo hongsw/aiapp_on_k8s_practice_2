@@ -1,0 +1,24 @@
+# Markdown files (except README.md)
+*.md
+!README.md
+
+# Log files
+log.txt
+log_improved.txt
+
+# Content files
+content.md
+
+# OS files
+.DS_Store
+.Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backup files
+*.backup
+*.bak
